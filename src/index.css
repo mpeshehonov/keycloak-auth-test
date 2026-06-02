@@ -1,0 +1,4 @@
+body {
+  margin: 0;
+  background: var(--pf-t--global--background--color--primary--default);
+}

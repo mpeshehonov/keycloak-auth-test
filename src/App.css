@@ -1,0 +1,12 @@
+/* Minimal layout styles over PatternFly */
+.app-section {
+  max-width: 860px;
+}
+
+.app-buttons {
+  margin-bottom: 1rem;
+}
+
+.profile-card {
+  margin-top: 1rem;
+}
